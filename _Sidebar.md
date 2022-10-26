@@ -1,5 +1,5 @@
 Index
-* Getting started
+* [Getting started](Getting Started)
 * Installation
 * Datamodel
   * Virtuagym API
